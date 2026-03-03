@@ -1,16 +1,84 @@
-# React + Vite
+# School User Data Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React-based user management application demonstrating authentication and role-based access control.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Project Overview
 
-## React Compiler
+This application simulates a school system where users can log in as either:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Admin**
+- **Student**
 
-## Expanding the ESLint configuration
+Based on the role, different dashboards are displayed.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Features
+
+### 🔐 Login Module
+- Email & password validation
+- Base64 password comparison
+- Error handling for invalid credentials
+
+### 👨‍💼 Admin Dashboard
+- View all students
+- Search students by name
+- Search students by subject
+- View detailed student information in popup modal
+- Logout functionality
+
+### 👨‍🎓 Student Dashboard
+- View personal details
+- View subjects and standard
+- Logout functionality
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- JavaScript (ES6)
+- CSS
+- Static JSON data
+
+---
+
+## 🧠 Architecture Highlights
+
+- Centralized authentication state in `App.jsx`
+- Role-based conditional rendering
+- Controlled form inputs using `useState`
+- Array filtering and search logic
+- Modular component structure
+
+---
+
+## ▶️ How To Run Locally
+
+1. Clone the repository
+2. Install dependencies:
+
+npm install
+
+
+3. Start development server:
+
+
+npm run dev
+
+
+---
+
+## 👤 Test Credentials
+
+### Admin
+Email: `alice@school.com`  
+Password: `admin123`
+
+### Student
+Email: `bob@school.com`  
+Password: `bob123`
+
+---
